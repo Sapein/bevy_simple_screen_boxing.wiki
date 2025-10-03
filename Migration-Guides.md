@@ -14,7 +14,7 @@ The `strict_pillarbox` option has been added, which acts the same as `strict_let
 Camera Change Detection has been removed, if you wish to re-add it you just need to make a system to detect camera changes, emit the `AdjustBoxing` event, and ensure that the system is in the `CameraBoxSet` system set, which runs in the `First` schedule.
 
 ## Bevy 0.17
-The Crate has been updated to the latest release of Bevy, Bevy 0.17!
+The Crate has been updated to the latest release of Bevy, Bevy 0.17! Please update the version of bevy you use in your `Cargo.toml` file to use this update.
 
 # 0.1.0 -> 0.1.1
 There are no changes needed to migrate to this version.
